@@ -1,1 +1,23 @@
-<!doctype html><meta charset="utf-8"><title>XeroCoon web app</title><meta http-equiv="refresh" content="0; url=portfolio/"><a href="portfolio/">XeroCoon: portfolio version</a>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XeroCoon web app</title>
+<style>
+:root{--paper:#f4f0e8;--ink:#1d1b19;--mute:#6d665d;--line:#d8d0c3;--red:#d8382b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1f1d1a;--ink:#f1ece3;--mute:#a89f93;--line:#3a3530}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 "Helvetica Neue",Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:56px 16px}
+.lab{color:var(--red);font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+h1{font-size:40px;line-height:1.05;margin:8px 0 12px;letter-spacing:-.02em}p{color:var(--mute);max-width:640px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:40px}
+a.card{display:block;border:1px solid var(--line);padding:22px;text-decoration:none;color:inherit;border-top:3px solid var(--ink)}
+a.card:hover{border-top-color:var(--red)}a.card h2{margin:6px 0 8px;font-size:22px}a.card small{display:block;margin-top:14px;font-size:12px;color:var(--mute)}
+footer{margin-top:48px;font-size:12px;color:var(--mute)}
+</style></head><body><main>
+<div class="lab">XeroCoon · Sarkhej Roza, Ahmedabad</div>
+<h1>A museum that exists only where the ruin's shade allows</h1>
+<p>Two versions of the same method, each computed live in the browser from sun, shade and the real site model.</p>
+<div class="grid">
+<a class="card" href="portfolio/"><div class="lab">Version 1 · portfolio</div><h2>The author's cocoon</h2><p>26 steps: sun on the ground, the 4–8 h band, GA growth, then the hand-drawn body taken forward panel by panel and floor by floor.</p><small>Opens portfolio/ · loads about 55 MB</small></a>
+<a class="card" href="museum/"><div class="lab">Version 2 · museum</div><h2>Polycentric courtyard museum</h2><p>Eight open courtyards grow outwards and merge into one cocoon that bridges over old roofs, keeps stairs and walkways clear, and holds real floors.</p><small>Opens museum/ · loads about 25 MB</small></a>
+</div>
+<footer>Needs a browser with WebGL. three.js r160 loads from jsDelivr.</footer>
+</main></body></html>
