@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XeroCoon · Sarkhej Roza museum</title><style>
+:root{--paper:#f4f0e8;--ink:#1d1b19;--mute:#6d665d;--line:#d8d0c3;--blue:#2f45b5;--red:#d8382b;--yel:#f2c832;--terra:#b8643c}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#fff;color:var(--ink);font:13px/1.45 "Helvetica Neue",Arial,sans-serif;overflow:hidden}
+#v{position:absolute;inset:0}#v canvas{display:block}
+#head{position:absolute;left:20px;top:18px;max-width:380px;background:rgba(244,240,232,.94);border:1px solid var(--line);padding:16px 18px}
+#head h1{margin:0;font-size:24px;letter-spacing:-.01em}#head .lab{color:var(--red);font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+#head p{margin:6px 0 0;color:var(--mute)}#log{margin-top:10px;font-size:11.5px;color:var(--blue)}
+#stats{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin-top:10px}#stats div{border-top:1px solid var(--ink);padding-top:4px}
+#stats b{display:block;font-size:16px}#stats span{font-size:10.5px;color:var(--mute)}
+#cap{position:absolute;right:20px;top:18px;width:300px;background:rgba(244,240,232,.94);border:1px solid var(--line);padding:14px 16px;font-weight:600;font-size:15px}
+#cap .k{display:block;color:var(--red);font-size:10px;letter-spacing:.14em;text-transform:uppercase}#cap p{margin:6px 0 0;font-weight:400;font-size:12.5px;color:var(--mute)}
+#legend{margin-top:8px;font-size:11px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#legend .ramp{display:block;width:100%;height:9px;background:linear-gradient(90deg,#2b3a9b,#3d86cc,#79c6a0,#f2d43c,#f08a2c,#d4301f)}
+#legend .ramp~span:last-child{margin-left:auto}#legend em{display:inline-block;width:11px;height:11px}
+#cutbox{margin-top:10px;font-size:11.5px;font-weight:400;color:var(--mute);display:flex;gap:8px;align-items:center}#cutbox input[type=range]{flex:1}
+#play{margin-top:10px;border:0;background:var(--ink);color:#fff;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer}
+#steps{position:absolute;left:20px;right:20px;bottom:18px;display:flex;gap:6px;overflow-x:auto}
+#steps button{flex:0 0 92px;text-align:left;border:1px solid var(--line);background:rgba(244,240,232,.94);padding:8px 10px;cursor:pointer;font:inherit;color:var(--ink)}
+#steps button b{display:block;font-size:15px}#steps button span{font-size:10.5px;color:var(--mute)}
+#steps button.on{background:var(--ink);color:#fff;border-color:var(--ink)}#steps button.on span{color:#d8d0c3}#steps button:disabled{opacity:.4;cursor:wait}
+@media (max-width:760px){#cap{top:auto;bottom:96px;left:12px;right:12px;width:auto}#head{left:12px;right:12px;max-width:none}#steps{left:12px;right:12px}}
+
+#back{float:right;font-size:11px;color:var(--mute);text-decoration:none;margin-left:10px}#back:hover{color:var(--red)}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script>window.MODEL_DIR='model_user';(function(){const real=window.fetch.bind(window);window.fetch=(u,o)=>String(u).startsWith('/save/')?Promise.resolve(new Response('ok')):real(u,o);})();</script></head><body>
+<div id="v"></div>
+<div id="head"><a id="back" href="../">← both versions</a><div class="lab">XeroCoon · Sarkhej Roza, Ahmedabad</div><h1>A museum that exists only where the ruin's shade allows</h1>
+<p>Climate is the curator, and the ruin is the structure. Steps 1 to 13 grow a cocoon on the real site from sun, shade and the old columns. Step 14 redraws it by hand as one body. Steps 15 to 26 take that body forward, panel by panel and floor by floor. All of it computed live, here.</p>
+<div id="log">Loading the model…</div><button id="play" hidden>▶ Play the process</button><div id="stats"></div></div>
+<div id="cap"><div id="capt"></div><div id="legend"></div><label id="cutbox"><input type="checkbox" id="cut"> Section cut <input type="range" id="cutv" min="10" max="100" value="50"></label></div>
+<div id="steps"></div>
+
+<script type="module" src="campus.js"></script>
+<script type="module" src="user.js"></script>
+<script type="module" src="steps_pre.js"></script>
+<script type="module" src="steps_user.js"></script>
+<script type="module" src="viewer_ui.js"></script>
+</body></html>
