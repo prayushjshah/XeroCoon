@@ -2,6 +2,12 @@
 
 XeroCoon is a museum at Sarkhej Roza, Ahmedabad, that grows only where the ruin's shade allows. This repo holds two versions of its process app. Both compute the design live in the browser from sun, shade and the real site model, using three.js and WebGL.
 
+<!-- demo-gif:start -->
+<p align="center">
+  <img src="docs/demo.gif" alt="XeroCoon: the museum grows on the Sarkhej Roza site step by step, from the sun-hours map through the evolving body plans and cocoon to the finished museum, then orbits" width="100%">
+</p>
+<!-- demo-gif:end -->
+
 | Folder | Version | What it shows |
 |---|---|---|
 | [`portfolio/`](portfolio/) | **V1: portfolio** | The 26-step process used in the portfolio. Steps 1–13: the sun on the ground, the 4–8 h band, and GA growth on the column-hall grid. Step 14: the hand-drawn cocoon. Steps 15–26: panels, openings and floors on that body. |
