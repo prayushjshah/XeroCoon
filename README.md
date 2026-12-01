@@ -25,15 +25,6 @@ python -m http.server 8000
 
 Then open http://localhost:8000/.
 
-## Publish on GitHub Pages
-
-1. Push this repo to GitHub.
-2. Open **Settings → Pages**.
-3. Set **Deploy from a branch** to `main` and the folder to `/ (root)`.
-4. The site goes live at `https://<user>.github.io/<repo>/`.
-
-`.nojekyll` is included, so GitHub serves the files as they are. The model files are 3–21 MB each, which is under GitHub's 100 MB per-file limit. Git LFS is not needed.
-
 ## Branches and tags
 
 | Ref | Contents |
